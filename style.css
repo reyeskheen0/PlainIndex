@@ -1,0 +1,107 @@
+@media (max-width:945px) {
+    .navbar {
+        backdrop-filter: none!important;
+    }
+    .navmenu {
+        display:none!important;
+        flex-direction: column;
+        position: absolute;
+        top:0;
+        right:0;
+        height:100vh;
+        width:13em;
+        backdrop-filter: blur(10px);
+        box-shadow: 2px 2px 2px 8px rgba(95, 95, 95, 0.486);
+        z-index: 1000;
+        gap: 30px!important;
+        padding-top:80px;
+    }
+    .navmenu-toggle {
+        display: block!important;
+        z-index: 1001;
+    }
+    .navmenu.active {
+        display:flex!important;
+    }
+}
+@media (max-width:520px) {
+    .navmenu {
+        width:100%;
+        align-items: center;
+    }
+    .bar {
+        background-color: white!important;
+    }
+    .navbar .nav-container .navmenu a {
+        color:white;
+    }
+    .navbar .nav-container .navmenu a:hover {
+        border-color: white;
+    }
+}
+* {
+    margin:0;
+    box-sizing:border-box;
+    padding:0;
+}
+body {
+    min-height:100vh;
+    background: url(background.png);
+    background-size:cover;
+}
+.navbar {
+    z-index:999;
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    backdrop-filter: blur(10px);
+    box-shadow:4px 4px 2px 2px rgba(95, 95, 95, 0.486);
+}
+.nav-container {
+    margin:10px 20px;
+    display:flex;
+    width:100%;
+    justify-content: space-between;
+    align-items: center;
+}
+.nav-Logo {
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    color:white;
+    font-size:50px;
+}
+.navmenu {
+    display: flex;
+    gap:60px;
+    font-size:25px;
+    list-style-type: none;
+}
+.navmenu a {
+    text-decoration: none;
+    color:#2696b2;
+    transition:all 0.3s ease;
+    border:2px solid transparent;
+    padding:10px;
+}
+.navmenu a:hover {
+    color:antiquewhite;
+    border:2px solid #2696b2;
+    border-radius:20px;
+}
+.navmenu-toggle {
+    display:none;
+    width:40px;
+    height:40px;
+    background:transparent;
+    border:none;
+    cursor:pointer;
+}
+.bar {
+    display:block;
+    background-color:#2696b2;
+    margin:3px;
+    width:35px;
+    height:9px;
+}
